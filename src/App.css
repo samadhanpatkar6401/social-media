@@ -1,0 +1,43 @@
+body {
+  width: 100%;
+}
+
+#root {
+  width: 100%;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: row; /* ← this is key */
+  width: 100%;
+  min-height: 100vh;
+}
+
+.content {
+  flex-grow: 1;
+  width: auto; /* optional override */
+}
+
+header.container-fluid {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+.Sidebar {
+  height: 70vh;
+}
+.post-card{
+    margin: 20px 50px;
+}
+.hashtag{
+    margin : 0px 3px;
+}
+.reactions{
+    margin: 15px;
+}
+.create-post{
+   width: 80%;
+    margin-left: 10%;
+    margin-top: 40px;
+}
