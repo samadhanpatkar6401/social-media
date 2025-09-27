@@ -41,3 +41,8 @@ header.container-fluid {
     margin-left: 10%;
     margin-top: 40px;
 }
+.welcome-message{
+    text-align: center;
+    margin-top: 50px;
+    color: burlywood;
+}
