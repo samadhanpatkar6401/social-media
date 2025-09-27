@@ -19,7 +19,7 @@ const Post = ({post}) => {
 
   </div>
   <div className="alert alert-success reactions" role="alert">
-  this post has {post.reactions} reactions
+  👍 {post.reactions.likes} Likes | 👎 {post.reactions.dislikes} Dislikes
 </div>
 </div>
 );
